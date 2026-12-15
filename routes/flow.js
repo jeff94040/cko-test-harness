@@ -8,7 +8,8 @@ flowRouter.post('/create-payment-session', async (req, res) => {
 
   req.body.processing_channel_id = req.get('Processing-Channel-Id')
 
-  const url = 'https://api.sandbox.checkout.com/payment-sessions'
+  const mssd = req.get('Client-Id').split("_")[1].slice(0, 8);
+  const url = `https://${mssd}.api.sandbox.checkout.com/payment-sessions`
   const request = {
     method: 'POST',
     body: JSON.stringify(req.body),
@@ -38,7 +39,8 @@ flowRouter.post('/create-payment-session', async (req, res) => {
 flowRouter.post('/submit-payment-session', async (req, res) => {
 
   //console.log(req.body)
-  const url = `https://api.sandbox.checkout.com/payment-sessions/${req.header('Session-Id')}/submit`
+  const mssd = req.get('Client-Id').split("_")[1].slice(0, 8);
+  const url = `https://${mssd}.api.sandbox.checkout.com/payment-sessions/${req.header('Session-Id')}/submit`
   const request = {
     method: 'POST',
     body: JSON.stringify(req.body),

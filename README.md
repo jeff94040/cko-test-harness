@@ -46,9 +46,10 @@ MONGO_DB_NAME=your_db_name
 MONGO_DB_CLUSTER_DOMAIN=cluster0.3.gcos.mongodb.net
 
 # Checkout.com NAS keys
-CKO_NAS_SECRET_KEY=sk_sbox_xxx
-CKO_NAS_PUBLIC_KEY=pk_sbox_xxx
+CKO_NAS_CLIENT_ID=cli_xxx
 CKO_NAS_PROCESSING_CHANNEL_ID=pc_xxx
+CKO_NAS_PUBLIC_KEY=pk_sbox_xxx
+CKO_NAS_SECRET_KEY=sk_sbox_xxx
 CKO_NAS_CURRENCY_ACCOUNT_ID=ca_xxx
 CKO_NAS_WEBHOOK_KEY=xxx...
 

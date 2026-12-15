@@ -96,6 +96,7 @@ const pages = {
     data: { 
       publicKey: process.env.CKO_NAS_PUBLIC_KEY, 
       processingChannelId: process.env.CKO_NAS_PROCESSING_CHANNEL_ID ,
+      clientId: process.env.CKO_NAS_CLIENT_ID,
       successUrl: process.env.SUCCESS_URL,
       failureUrl: process.env.FAILURE_URL
     } 

@@ -24,6 +24,7 @@ const UI = {
   eventsTableBody: document.querySelector('#events-table-body'),
   eventsTableHead: document.querySelector('#events-table-head'),
   processingChannelId: document.querySelector('#pc-id'),
+  clientId: document.querySelector('#client-id'),
   publicKey: document.querySelector('#pk'),
   secretKey: document.querySelector('#sk')
 };
@@ -123,6 +124,7 @@ async function renderPaymentComponents() {
       headers: {
         'Content-Type': 'application/json',
         'Processing-Channel-Id': UI.processingChannelId.value,
+        'Client-Id': UI.clientId.value,
         'Public-Key': UI.publicKey.value,
         'Authorization': UI.secretKey.value
       },
@@ -229,6 +231,7 @@ async function renderPaymentComponents() {
           headers: {
             'Content-Type': 'application/json',
             'Authorization': UI.secretKey.value,
+            'Client-Id': UI.clientId.value,
             'Session-Id': JSON.parse(UI.resTextArea.value).id
           },
           body: JSON.stringify({
