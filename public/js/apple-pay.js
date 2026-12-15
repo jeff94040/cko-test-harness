@@ -1,4 +1,5 @@
-import { faker } from '/vendor/@faker-js/faker/dist/esm/locale/en_US.mjs'
+//import { faker } from '/vendor/@faker-js/faker/dist/esm/locale/en_US.mjs'
+import { faker } from '@faker-js/faker';
 
 const UI = {
   payInOrPayout : document.querySelector('#pay-in-or-payout'),

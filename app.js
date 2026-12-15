@@ -128,7 +128,7 @@ app.use('/', upapiRouter);
 app.use('/', webhooksRouter);
 
 // Static Assets
-app.use('/vendor/@faker-js/faker', express.static(path.join(__dirname, 'node_modules', '@faker-js', 'faker')));
+//app.use('/vendor/@faker-js/faker', express.static(path.join(__dirname, 'node_modules', '@faker-js', 'faker')));
 app.use(express.static(path.join(__dirname, 'public'), {
   extensions: ['html'],
   index: false

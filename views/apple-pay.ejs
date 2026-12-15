@@ -47,7 +47,13 @@
   <div class="m-3" id="apple-pay-unsupported"></div>
 
   <%- include('bootstrap-js'); %>
-
+  <script type="importmap">
+    {
+      "imports": {
+        "@faker-js/faker": "https://esm.sh/@faker-js/faker@10.6.0"
+      }
+    }
+  </script>
   <script type="module" src="js/apple-pay.js"></script>
 
 </body>
